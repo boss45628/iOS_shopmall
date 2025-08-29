@@ -1,0 +1,31 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+
+# Archives / symbols
+*.ipa
+*.dSYM*
+*.xcarchive
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods（若有用）
+Pods/
+
+# Carthage（若有用）
+Carthage/Build/
+
+# Fastlane（若有用）
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
